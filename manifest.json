@@ -1,0 +1,65 @@
+{
+  "id": "./index.html",
+  "name": "Barbearia Black Crown — Agendamento",
+  "short_name": "Black Crown",
+  "description": "Barbearia Black Crown — Cortes masculinos, barba com toalha quente, combos exclusivos e agendamento online.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#121110",
+  "theme_color": "#c89b54",
+  "categories": ["lifestyle", "beauty", "business"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Promoções & Combos",
+      "short_name": "Promoções",
+      "description": "Ver promoções e combos da barbearia",
+      "url": "./index.html#promocoes",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Catálogo de Serviços",
+      "short_name": "Serviços",
+      "description": "Explorar cortes, barba e tratamentos",
+      "url": "./index.html#procedimentos",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Últimos Posts Instagram",
+      "short_name": "Novidades",
+      "description": "Ver novidades e estilos da barbearia",
+      "url": "./index.html#galeria",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

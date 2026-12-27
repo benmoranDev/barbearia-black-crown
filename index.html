@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover">
+  <title>Barbearia Black Crown — Barbearia Clássica &amp; Agendamento</title>
+  <meta name="description" content="Barbearia Black Crown — Conheça nossos procedimentos, promoções exclusivas, equipe de cabeleireiros e faça seu agendamento online.">
+
+  <!-- PWA: Android & iOS Native Install -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#c89b54">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Black Crown">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 4.6.2 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+  <!-- Font Awesome 5.15 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Custom CSS3 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-spy="scroll" data-target="#mainNavbar" data-offset="90">
+
+  <!-- Navbar -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#inicio">
+        <span class="brand-icon mr-2"><i class="fas fa-cut"></i></span>
+        <span>
+          <strong class="brand-title">Black Crown</strong>
+          <small class="d-block brand-subtitle">BARBERSHOP</small>
+        </span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ml-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#promocoes">Promoções</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#procedimentos">Catálogo</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#galeria">Instagram</a>
+          </li>
+          <li class="nav-item ml-lg-2 mt-2 mt-lg-0">
+            <button type="button" id="btnOpenCart" class="btn btn-outline-light btn-sm px-3 rounded-pill mr-lg-2 mb-2 mb-lg-0" title="Abrir carrinho de procedimentos">
+              <i class="fas fa-shopping-bag mr-1"></i> Carrinho
+              <span id="cartCountBadge" class="badge badge-pill badge-danger ml-1 d-none">0</span>
+            </button>
+          </li>
+          <li class="nav-item mt-1 mt-lg-0">
+            <button type="button" id="btnUnifiedAuth" class="btn btn-outline-light btn-sm px-3 rounded-pill mr-lg-2 mb-2 mb-lg-0" title="Entrar ou criar sua conta">
+              <i class="far fa-user-circle mr-1" id="unifiedAuthIcon"></i>
+              <span id="unifiedAuthLabel">Entrar / Cadastrar</span>
+              <span id="navBadge24h" class="badge badge-pill badge-danger badge-pulse ml-1 d-none">0</span>
+            </button>
+          </li>
+          <li class="nav-item mt-1 mt-lg-0">
+            <button type="button" id="btnInstallAppNav" class="btn btn-light border btn-sm px-3 rounded-pill mr-lg-2 mb-2 mb-lg-0" title="Instalar no celular (Android / iOS)">
+              <i class="fas fa-mobile-alt text-accent mr-1"></i> Instalar App
+            </button>
+          </li>
+          <li class="nav-item mt-1 mt-lg-0">
+            <button type="button" id="btnNavGoBooking" class="btn btn-brand btn-sm px-3 rounded-pill">
+              <i class="far fa-calendar-plus mr-1"></i> Agendar
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="inicio" class="hero-section">
+    <div class="ambient-orb orb-hero-1" aria-hidden="true"></div>
+    <div class="ambient-orb orb-hero-2" aria-hidden="true"></div>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-5 mb-lg-0 reveal">
+          <span class="hero-eyebrow"><i class="fas fa-sparkles mr-1"></i> Agendamento Online &amp; Barbearia Clássica</span>
+          <h1 class="hero-title mt-3">Estilo clássico, navalha afiada e horário marcado.</h1>
+          <p class="hero-lead mt-3">
+            Cortes degradê, barba com toalha quente e combos exclusivos. Escolha seu barbeiro favorito e agende seu horário sem fila.
+          </p>
+          <div class="d-flex flex-wrap mt-4">
+            <button type="button" id="btnHeroGoBooking" class="btn btn-brand btn-lg rounded-pill mr-3 mb-2 shadow-sm">
+              <i class="far fa-calendar-check mr-2"></i>Fazer Agendamento
+            </button>
+            <a href="#procedimentos" class="btn btn-outline-light btn-lg rounded-pill mb-2">
+              <i class="fas fa-tags mr-2"></i>Ver Catálogo &amp; Valores
+            </a>
+          </div>
+
+          <div class="hero-meta d-flex flex-wrap mt-4 pt-2">
+            <div class="mr-4 mb-2">
+              <i class="far fa-clock text-accent mr-1"></i>
+              <span>Ter a Sáb • 09h às 21h</span>
+            </div>
+            <div class="mr-4 mb-2">
+              <i class="fas fa-calendar-check text-accent mr-1"></i>
+              <span>Agendamento Online</span>
+            </div>
+            <div class="mb-2">
+              <i class="fas fa-shield-alt text-accent mr-1"></i>
+              <span>Seus dados protegidos</span>
+            </div>
+          </div>
+
+          <!-- Atalhos Redes Sociais no Hero -->
+          <div class="d-flex align-items-center mt-3">
+            <span class="small text-muted mr-3 font-weight-semibold">Siga a barbearia:</span>
+            <a href="https://instagram.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="social-circle social-instagram mr-2" aria-label="Instagram" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com/@barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="social-circle social-tiktok mr-2" aria-label="TikTok" title="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://facebook.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="social-circle social-facebook mr-2" aria-label="Facebook" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://pinterest.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="social-circle social-pinterest mr-2" aria-label="Pinterest" title="Pinterest">
+              <i class="fab fa-pinterest-p"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal reveal-delay-1">
+          <div class="hero-visual-wrapper">
+            <div class="hero-photo-frame shadow-lg">
+              <img
+                src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1000&q=85"
+                alt="Ambiente clássico da Barbearia Black Crown"
+                class="img-fluid hero-main-img"
+                loading="eager">
+              <div class="hero-rating-badge float-slow">
+                <i class="fas fa-star text-warning mr-1"></i>
+                <strong>4.9</strong>
+                <span class="text-muted small ml-1">(320+ avaliações)</span>
+              </div>
+            </div>
+
+            <!-- Card Público de Destaques do Salão -->
+            <div class="hero-card glass-card card border-0 shadow-lg mt-n4 mx-3 mx-sm-4">
+              <div class="card-body p-3 p-sm-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-soft-accent px-3 py-1 rounded-pill">Atendimento Personalizado</span>
+                  <small class="text-muted" id="heroTodayDate"></small>
+                </div>
+                <div class="row text-center mb-3">
+                  <div class="col-4 border-right">
+                    <div class="hero-stat-num text-accent">9+</div>
+                    <small class="text-muted">Serviços</small>
+                  </div>
+                  <div class="col-4 border-right">
+                    <div class="hero-stat-num">3</div>
+                    <small class="text-muted">Especialistas</small>
+                  </div>
+                  <div class="col-4">
+                    <div class="hero-stat-num text-success">100%</div>
+                    <small class="text-muted">Online</small>
+                  </div>
+                </div>
+                <div class="alert alert-whatsapp-soft mb-0 py-2 px-3 d-flex align-items-center" role="alert">
+                  <i class="fas fa-sparkles fa-lg text-accent mr-2"></i>
+                  <span class="small text-muted">Explore nossos combos de corte e barba, adicione ao carrinho e agende seu horário em minutos.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção 0: Combos &amp; Promoções na Home -->
+    <section id="promocoes" class="section-padding bg-dark-deep border-bottom">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 reveal">
+          <div>
+            <span class="section-tag"><i class="fas fa-fire mr-1"></i>Ofertas Especiais</span>
+            <h2 class="section-title mb-1">Combos &amp; Promoções</h2>
+            <p class="text-muted mb-0">Adicione ao carrinho ou abra a página exclusiva de cada procedimento para ver todos os detalhes.</p>
+          </div>
+          <a href="#galeria" class="small font-weight-semibold text-accent mt-2 mt-md-0">
+            Ver novidades no Instagram →
+          </a>
+        </div>
+        <div class="row" id="featuredPromosGrid">
+          <!-- Renderizado via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 1: Procedimentos e Valores com Fotos -->
+    <section id="procedimentos" class="section-padding bg-dark-surface">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 reveal">
+          <div>
+            <span class="section-tag">Catálogo Completo</span>
+            <h2 class="section-title mb-1">Serviços &amp; Valores</h2>
+            <p class="text-muted mb-0">Selecione um ou mais serviços para montar seu atendimento personalizado.</p>
+          </div>
+          <div class="mt-3 mt-md-0">
+            <div class="btn-group btn-group-sm flex-wrap category-filter" role="group" aria-label="Filtrar categoria de procedimentos" id="categoryFilters">
+              <button type="button" class="btn btn-filter active" data-category="todos">Todos</button>
+              <button type="button" class="btn btn-filter" data-category="Cortes">Cortes</button>
+              <button type="button" class="btn btn-filter" data-category="Barba">Barba</button>
+              <button type="button" class="btn btn-filter" data-category="Tratamentos">Tratamentos</button>
+              <button type="button" class="btn btn-filter" data-category="Combos">Combos</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row" id="proceduresGrid">
+          <!-- Renderizado via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 2: Formulário de Agendamento (Visível APENAS para usuários cadastrados/logados) -->
+    <section id="agendar" class="section-padding bg-dark-deep border-top d-none">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-tag"><i class="fas fa-user-check mr-1"></i>Exclusivo para Usuários Cadastrados</span>
+          <h2 class="section-title">Finalizar Agendamento</h2>
+          <p class="text-muted max-w-600 mx-auto" id="bookingAuthSubtitle">Confira os procedimentos do seu carrinho, escolha o profissional e o melhor dia e horário disponível.</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-8 mb-4 mb-lg-0 reveal">
+            <div class="card border-0 shadow-sm rounded-lg booking-card">
+              <div class="card-body p-4 p-md-5">
+                <form id="bookingForm" class="needs-validation" novalidate>
+                  <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap">
+                    <h5 class="form-section-heading mb-0"><span class="step-num">1</span> Seus Dados</h5>
+                    <button type="button" class="btn btn-link btn-sm text-accent p-0 admin-only-control d-none" id="btnQuickAddClientFromForm">
+                      <i class="fas fa-user-plus mr-1"></i>Cadastro completo
+                    </button>
+                  </div>
+
+                  <!-- Seletor de Cliente (Visível APENAS quando o Administrador desbloqueia a Área Restrita) -->
+                  <div class="form-group admin-only-control d-none" id="adminClientSelectorBlock">
+                    <label for="registeredClientSelect" class="small font-weight-semibold text-muted">
+                      <i class="fas fa-user-lock mr-1 text-accent"></i>Selecionar cliente da base restrita (opcional)
+                    </label>
+                    <select class="custom-select" id="registeredClientSelect">
+                      <option value="">— Novo cliente (preencher manualmente abaixo) —</option>
+                    </select>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group col-md-6">
+                      <label for="clientName">Nome Completo <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" id="clientName" placeholder="Ex.: Carlos Eduardo Silva" required minlength="3">
+                      <div class="invalid-feedback">Informe seu nome completo.</div>
+                    </div>
+                    <div class="form-group col-md-6">
+                      <label for="clientWhatsapp">WhatsApp (com DDD) <span class="text-danger">*</span></label>
+                      <div class="input-group">
+                        <div class="input-group-prepend">
+                          <span class="input-group-text bg-dark-surface"><i class="fab fa-whatsapp text-whatsapp"></i></span>
+                        </div>
+                        <input type="tel" class="form-control" id="clientWhatsapp" placeholder="(11) 99999-9999" required pattern="\(\d{2}\)\s?\d{4,5}-\d{4}">
+                        <div class="invalid-feedback">Informe um número de WhatsApp válido com DDD.</div>
+                      </div>
+                      <small class="form-text text-muted">Informe seu WhatsApp para contato sobre o seu atendimento.</small>
+                    </div>
+                  </div>
+
+                  <div class="custom-control custom-checkbox mb-2 admin-only-control d-none" id="saveNewClientWrapper">
+                    <input type="checkbox" class="custom-control-input" id="saveNewClientCheck" checked>
+                    <label class="custom-control-label small text-muted" for="saveNewClientCheck">
+                      Salvar automaticamente na base criptografada de clientes
+                    </label>
+                  </div>
+
+                  <hr class="my-4">
+
+                  <h5 class="form-section-heading mb-3"><span class="step-num">2</span> Escolha os Procedimentos <span class="text-danger">*</span></h5>
+                  <div id="bookingProceduresList" class="row">
+                    <!-- Checkboxes de procedimentos renderizados via JS -->
+                  </div>
+                  <div id="proceduresError" class="text-danger small mt-1 d-none">
+                    <i class="fas fa-exclamation-circle mr-1"></i>Selecione pelo menos um procedimento.
+                  </div>
+
+                  <hr class="my-4">
+
+                  <h5 class="form-section-heading mb-3"><span class="step-num">3</span> Profissional, Data e Horário</h5>
+                  <div class="form-row">
+                    <div class="form-group col-md-6">
+                      <label for="professionalSelect">Barbeiro <span class="text-danger">*</span></label>
+                      <select class="custom-select" id="professionalSelect" required>
+                        <!-- Renderizado via JS -->
+                      </select>
+                      <div class="invalid-feedback">Selecione um profissional.</div>
+                    </div>
+                    <div class="form-group col-md-6">
+                      <label for="appointmentDate">Data do Procedimento <span class="text-danger">*</span></label>
+                      <input type="date" class="form-control" id="appointmentDate" required>
+                      <div class="invalid-feedback">Escolha uma data válida (hoje ou futura).</div>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="d-block">Horários Disponíveis <span class="text-danger">*</span></label>
+                    <div id="timeSlotsContainer" class="time-slots-grid">
+                      <!-- Horários renderizados via JS -->
+                    </div>
+                    <input type="hidden" id="selectedTime" required>
+                    <div id="timeSlotError" class="text-danger small mt-1 d-none">
+                      <i class="fas fa-exclamation-circle mr-1"></i>Escolha um horário disponível na agenda.
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="appointmentNotes">Observações (opcional)</label>
+                    <textarea class="form-control" id="appointmentNotes" rows="2" placeholder="Ex.: Degradê baixo na zero, barba com toalha quente, preferência de acabamento..."></textarea>
+                  </div>
+
+                  <div class="d-flex flex-wrap align-items-center justify-content-between mt-4 pt-2">
+                    <div class="custom-control custom-checkbox mb-2 mb-sm-0 admin-only-control d-none" id="autoConfirmWrapper">
+                      <input type="checkbox" class="custom-control-input" id="autoConfirmCheck">
+                      <label class="custom-control-label small text-muted" for="autoConfirmCheck">
+                        Já registrar como <strong>Confirmado</strong> na agenda
+                      </label>
+                    </div>
+                    <div class="small text-muted mb-2 mb-sm-0 public-only-control">
+                      <i class="fas fa-lock text-accent mr-1"></i>Seus dados são criptografados com segurança.
+                    </div>
+                    <button type="submit" class="btn btn-brand btn-lg rounded-pill px-4">
+                      <i class="far fa-calendar-check mr-2"></i>Solicitar Agendamento
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resumo Lateral do Agendamento -->
+          <div class="col-lg-4 reveal reveal-delay-1">
+            <div class="card border-0 shadow-sm rounded-lg sticky-summary">
+              <div class="card-header bg-dark text-white py-3 border-0 rounded-top">
+                <h5 class="mb-0 d-flex align-items-center">
+                  <i class="fas fa-receipt mr-2 text-accent"></i>Resumo do Agendamento
+                </h5>
+              </div>
+              <div class="card-body p-4">
+                <div id="summaryEmpty" class="text-center py-4 text-muted">
+                  <i class="fas fa-cut fa-2x mb-2 opacity-50"></i>
+                  <p class="small mb-0">Selecione um ou mais procedimentos para visualizar o valor total e a duração estimada.</p>
+                </div>
+
+                <div id="summaryContent" class="d-none">
+                  <ul class="list-unstyled mb-3" id="summaryItems"></ul>
+                  <hr>
+                  <div class="d-flex justify-content-between small text-muted mb-2">
+                    <span><i class="far fa-clock mr-1"></i>Duração estimada:</span>
+                    <strong id="summaryDuration">0 min</strong>
+                  </div>
+                  <div class="d-flex justify-content-between small text-muted mb-2">
+                    <span><i class="far fa-user mr-1"></i>Profissional:</span>
+                    <strong id="summaryProfessional">-</strong>
+                  </div>
+                  <div class="d-flex justify-content-between small text-muted mb-3">
+                    <span><i class="far fa-calendar-alt mr-1"></i>Data e hora:</span>
+                    <strong id="summaryDateTime">Não definido</strong>
+                  </div>
+                  <div class="summary-total-box p-3 rounded d-flex justify-content-between align-items-center">
+                    <span class="font-weight-semibold">Valor Total</span>
+                    <span class="h4 mb-0 font-weight-bold text-accent" id="summaryTotalPrice">R$ 0,00</span>
+                  </div>
+                </div>
+
+                <div class="mt-4 pt-3 border-top small text-muted">
+                  <p class="mb-1"><i class="fas fa-shield-alt text-accent mr-1"></i> <strong>Atendimento Garantido:</strong></p>
+                  <p class="mb-0">O pagamento é realizado presencialmente na barbearia após o seu atendimento.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 3: Equipe, Últimos Posts no Instagram (Novidades & Promoções) & Redes Sociais -->
+    <section id="galeria" class="section-padding bg-dark-surface border-top">
+      <div class="ambient-orb orb-ig-1" aria-hidden="true"></div>
+      <div class="ambient-orb orb-ig-2" aria-hidden="true"></div>
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4 reveal">
+          <div>
+            <span class="section-tag"><i class="fab fa-instagram mr-1"></i>Instagram • Novidades &amp; Promoções</span>
+            <h2 class="section-title mb-1">Últimos Posts no Instagram</h2>
+            <p class="text-muted mb-0">Fique por dentro dos combos da semana, novos estilos de corte e barba e novidades da barbearia.</p>
+          </div>
+          <div class="mt-3 mt-lg-0 d-flex flex-wrap align-items-center">
+            <button type="button" class="btn btn-brand btn-sm rounded-pill mr-2 mb-2 admin-only-control d-none" id="btnOpenNewIgPostModal">
+              <i class="fas fa-plus mr-1"></i>Publicar Post / Promoção
+            </button>
+            <a href="https://instagram.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="btn btn-social-ig btn-sm rounded-pill mr-2 mb-2">
+              <i class="fab fa-instagram mr-1"></i>@barbeariablackcrown
+            </a>
+            <button type="button" class="btn btn-outline-light btn-sm rounded-pill mb-2" id="btnShareSalon">
+              <i class="fas fa-share-alt mr-1"></i>Compartilhar Barbearia
+            </button>
+          </div>
+        </div>
+
+        <!-- Filtros dos Posts do Instagram -->
+        <div class="mb-4 reveal">
+          <div class="btn-group btn-group-sm flex-wrap" role="group" aria-label="Filtrar posts do Instagram" id="igCategoryFilters">
+            <button type="button" class="btn btn-filter active" data-ig-filter="todos">Todos os Posts</button>
+            <button type="button" class="btn btn-filter" data-ig-filter="Promoção">🔥 Promoções</button>
+            <button type="button" class="btn btn-filter" data-ig-filter="Novidade">✨ Novidades</button>
+            <button type="button" class="btn btn-filter" data-ig-filter="Transformação">💇 Transformações</button>
+          </div>
+        </div>
+
+        <!-- Feed Últimos Posts do Instagram -->
+        <div class="row mb-5" id="socialGalleryGrid">
+          <!-- Renderizado via JS -->
+        </div>
+
+        <!-- Equipe de Cabeleireiros -->
+        <div class="mb-3 reveal">
+          <span class="section-tag">Especialistas</span>
+          <h3 class="h4 font-weight-bold mb-0">Nossos Barbeiros</h3>
+        </div>
+        <div class="row mb-4" id="teamGrid">
+          <!-- Renderizado via JS -->
+        </div>
+
+        <!-- Banner de Integração Social -->
+        <div class="social-cta-banner glass-card card border-0 shadow-sm mt-4 reveal">
+          <div class="card-body p-4 d-flex flex-column flex-md-row align-items-center justify-content-between">
+            <div class="mb-3 mb-md-0 text-center text-md-left">
+              <h5 class="font-weight-bold mb-1">Marque <span class="text-accent">#BarbeariaBlackCrown</span> nas suas fotos!</h5>
+              <p class="small text-muted mb-0">Acompanhe combos da semana, novos estilos de degradê, dicas de barba e horários promocionais.</p>
+            </div>
+            <div class="d-flex flex-wrap justify-content-center">
+              <a href="https://instagram.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="btn btn-social-ig btn-sm rounded-pill mr-2 mb-1">
+                <i class="fab fa-instagram mr-1"></i>Instagram
+              </a>
+              <a href="https://tiktok.com/@barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm rounded-pill mr-2 mb-1">
+                <i class="fab fa-tiktok mr-1"></i>TikTok
+              </a>
+              <a href="https://facebook.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm rounded-pill mr-2 mb-1">
+                <i class="fab fa-facebook-f mr-1"></i>Facebook
+              </a>
+              <a href="https://wa.me/5511999990000?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20agendamentos%20no%20Studio%20Lumi%C3%A8re%20Hair." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm rounded-pill mb-1">
+                <i class="fab fa-whatsapp mr-1"></i>WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         PAINEL DO CLIENTE (Exibido APENAS quando o cliente faz login)
+         Mostra exclusivamente os dados e agendamentos do próprio cliente
+         ========================================================================= -->
+    <div id="clientPortalArea" class="client-portal-wrapper d-none" aria-label="Painel do Cliente">
+      <div class="client-portal-bar py-3">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between">
+          <div class="d-flex align-items-center mb-2 mb-md-0">
+            <span class="client-avatar mr-3" id="clientPortalAvatar">CL</span>
+            <div>
+              <span class="badge badge-soft-accent rounded-pill px-2 py-0 small">Painel do Cliente</span>
+              <h5 class="mb-0 font-weight-bold text-white" id="clientPortalName">Cliente</h5>
+              <small class="text-white-50" id="clientPortalContact"></small>
+            </div>
+          </div>
+          <div class="d-flex flex-wrap align-items-center">
+            <button type="button" class="btn btn-brand btn-sm rounded-pill px-3 mr-2 mb-1" id="btnClientNewBooking">
+              <i class="far fa-calendar-plus mr-1"></i>Novo Agendamento
+            </button>
+            <button type="button" class="btn btn-outline-light btn-sm rounded-pill px-3 mr-2 mb-1" id="btnClientEditProfile">
+              <i class="fas fa-user-edit mr-1"></i>Meu Perfil
+            </button>
+            <button type="button" class="btn btn-outline-danger btn-sm rounded-pill px-3 mb-1" id="btnClientLogout">
+              <i class="fas fa-sign-out-alt mr-1"></i>Sair
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section class="section-padding bg-dark-deep">
+        <div class="container">
+          <div class="row mb-4">
+            <div class="col-4">
+              <div class="kpi-card card border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                  <small class="text-muted text-uppercase font-weight-bold">Meus Horários</small>
+                  <div class="h3 font-weight-bold mb-0 mt-1" id="clientKpiTotal">0</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="kpi-card card border-0 shadow-sm h-100 border-left-success">
+                <div class="card-body py-3">
+                  <small class="text-muted text-uppercase font-weight-bold">Confirmados</small>
+                  <div class="h3 font-weight-bold text-success mb-0 mt-1" id="clientKpiConfirmed">0</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="kpi-card card border-0 shadow-sm h-100 border-left-warning">
+                <div class="card-body py-3">
+                  <small class="text-muted text-uppercase font-weight-bold">Pendentes</small>
+                  <div class="h3 font-weight-bold text-warning mb-0 mt-1" id="clientKpiPending">0</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm">
+            <div class="card-header bg-dark-surface py-3 d-flex justify-content-between align-items-center">
+              <h5 class="mb-0 font-weight-bold"><i class="far fa-calendar-alt text-accent mr-2"></i>Meus Agendamentos</h5>
+              <small class="text-muted">Acompanhe o status dos seus procedimentos agendados</small>
+            </div>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0 agenda-table">
+                <thead class="thead-light">
+                  <tr>
+                    <th scope="col">Data &amp; Hora</th>
+                    <th scope="col">Procedimentos</th>
+                    <th scope="col">Profissional</th>
+                    <th scope="col">Valor</th>
+                    <th scope="col">Status</th>
+                    <th scope="col" class="text-right">Ações</th>
+                  </tr>
+                </thead>
+                <tbody id="clientAppointmentsBody"></tbody>
+              </table>
+            </div>
+            <div id="clientAppointmentsEmpty" class="text-center py-5 d-none">
+              <i class="far fa-calendar-plus fa-3x text-muted mb-3"></i>
+              <h6 class="text-muted">Você ainda não possui agendamentos</h6>
+              <p class="small text-muted mb-3">Escolha um procedimento e agende seu horário agora mesmo.</p>
+              <button type="button" class="btn btn-brand btn-sm rounded-pill" id="btnClientEmptyBook">Agendar Agora</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =========================================================================
+         ÁREA RESTRITA DO PROPRIETÁRIO / ADMINISTRADOR (Desbloqueada com Senha Mestra)
+         Contém: Central WhatsApp 24h, Agenda de Confirmações e Base de Clientes
+         ========================================================================= -->
+    <div id="adminProtectedArea" class="admin-protected-wrapper d-none" aria-label="Painel do Proprietário e Administrador">
+      <!-- Barra de Segurança do Painel -->
+      <div class="admin-security-bar py-2">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between">
+          <div class="d-flex align-items-center mb-2 mb-md-0">
+            <span class="badge badge-success mr-2 px-2 py-1"><i class="fas fa-user-shield mr-1"></i>Proprietário / Admin</span>
+            <strong class="small mr-2">Painel Administrativo</strong>
+            <span class="badge badge-dark border border-secondary small d-none d-sm-inline" id="adminCryptoBadge">AES-256-GCM</span>
+          </div>
+          <div class="d-flex flex-wrap align-items-center">
+            <a href="#whatsapp-24h" class="admin-nav-pill mr-1">WhatsApp 24h</a>
+            <a href="#agenda" class="admin-nav-pill mr-1">Agenda</a>
+            <a href="#clientes" class="admin-nav-pill mr-2">Clientes</a>
+            <button type="button" class="btn btn-outline-light btn-sm rounded-pill px-2 mr-2" id="btnOpenChangePassword" title="Alterar Senha Mestra">
+              <i class="fas fa-key mr-1"></i>Senha
+            </button>
+            <button type="button" class="btn btn-danger btn-sm rounded-pill px-3" id="btnLockAdminPanel">
+              <i class="fas fa-lock mr-1"></i>Bloquear / Sair
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Painel Admin 1: Central de Disparos WhatsApp (Antes de 24h) -->
+      <section id="whatsapp-24h" class="section-padding bg-dark-deep border-bottom">
+        <div class="container">
+          <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-center mb-4">
+            <div>
+              <span class="section-tag text-whatsapp"><i class="fab fa-whatsapp mr-1"></i>Automação &amp; Lembretes</span>
+              <h2 class="section-title mb-1">Disparo WhatsApp — Janela de 24 Horas</h2>
+              <p class="text-muted mb-0">Agendamentos que acontecem nas próximas 24 horas aparecem aqui automaticamente para confirmação via WhatsApp.</p>
+            </div>
+            <div class="mt-3 mt-lg-0 d-flex flex-wrap">
+              <button type="button" class="btn btn-outline-light btn-sm rounded-pill mr-2 mb-2" id="btnEnableNotifications">
+                <i class="far fa-bell mr-1"></i>Ativar Alertas
+              </button>
+              <button type="button" class="btn btn-outline-light btn-sm rounded-pill mr-2 mb-2" data-toggle="modal" data-target="#whatsappConfigModal">
+                <i class="fas fa-cog mr-1"></i>Mensagem &amp; Webhook
+              </button>
+              <button type="button" class="btn btn-whatsapp btn-sm rounded-pill mb-2" id="btnDispatchAll24h">
+                <i class="fab fa-whatsapp mr-1"></i>Disparar Pendentes (<span id="countPending24h">0</span>)
+              </button>
+            </div>
+          </div>
+
+          <div id="whatsapp24hContainer" class="row"></div>
+
+          <div class="mt-4">
+            <a class="small font-weight-semibold text-muted" data-toggle="collapse" href="#dispatchLogCollapse" role="button" aria-expanded="false" aria-controls="dispatchLogCollapse">
+              <i class="fas fa-history mr-1"></i>Ver histórico de disparos WhatsApp (<span id="dispatchLogCount">0</span>)
+            </a>
+            <div class="collapse mt-2" id="dispatchLogCollapse">
+              <div class="card card-body bg-dark-surface border-0 shadow-sm p-3">
+                <ul class="list-unstyled mb-0 small" id="dispatchLogList">
+                  <li class="text-muted">Nenhum disparo registrado ainda.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Painel Admin 2: Agenda e Confirmação de Procedimentos -->
+      <section id="agenda" class="section-padding bg-dark-surface border-bottom">
+        <div class="container">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
+            <div>
+              <span class="section-tag">Gestão Interna</span>
+              <h2 class="section-title mb-1">Agenda &amp; Confirmação de Procedimentos</h2>
+              <p class="text-muted mb-0">Confirme presenças, acompanhe valores previstos e gerencie todos os horários agendados.</p>
+            </div>
+            <div class="mt-3 mt-md-0">
+              <button type="button" class="btn btn-outline-light btn-sm rounded-pill" id="btnResetDemoData" title="Restaurar clientes e agendamentos de demonstração">
+                <i class="fas fa-undo mr-1"></i>Restaurar Dados Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="row mb-4">
+            <div class="col-6 col-md-3 mb-3">
+              <div class="kpi-card card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <small class="text-muted text-uppercase font-weight-bold">Total na Agenda</small>
+                  <div class="h3 font-weight-bold mb-0 mt-1" id="kpiTotal">0</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+              <div class="kpi-card card border-0 shadow-sm h-100 border-left-warning">
+                <div class="card-body">
+                  <small class="text-muted text-uppercase font-weight-bold">Aguardando Confirmação</small>
+                  <div class="h3 font-weight-bold text-warning mb-0 mt-1" id="kpiPending">0</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+              <div class="kpi-card card border-0 shadow-sm h-100 border-left-success">
+                <div class="card-body">
+                  <small class="text-muted text-uppercase font-weight-bold">Confirmados</small>
+                  <div class="h3 font-weight-bold text-success mb-0 mt-1" id="kpiConfirmed">0</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+              <div class="kpi-card card border-0 shadow-sm h-100 border-left-info">
+                <div class="card-body">
+                  <small class="text-muted text-uppercase font-weight-bold">Concluídos</small>
+                  <div class="h3 font-weight-bold text-info mb-0 mt-1" id="kpiCompleted">0</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm mb-4">
+            <div class="card-body py-3 bg-dark-deep rounded">
+              <div class="form-row align-items-center">
+                <div class="col-md-4 mb-2 mb-md-0">
+                  <div class="input-group input-group-sm">
+                    <div class="input-group-prepend">
+                      <span class="input-group-text bg-dark-surface border-right-0"><i class="fas fa-search text-muted"></i></span>
+                    </div>
+                    <input type="text" class="form-control border-left-0" id="agendaSearch" placeholder="Buscar cliente, telefone ou procedimento...">
+                  </div>
+                </div>
+                <div class="col-md-3 mb-2 mb-md-0">
+                  <select class="custom-select custom-select-sm" id="agendaStatusFilter">
+                    <option value="todos">Todos os status</option>
+                    <option value="pendente">Pendentes</option>
+                    <option value="confirmado">Confirmados</option>
+                    <option value="concluido">Concluídos</option>
+                    <option value="cancelado">Cancelados</option>
+                  </select>
+                </div>
+                <div class="col-md-3 mb-2 mb-md-0">
+                  <input type="date" class="form-control form-control-sm" id="agendaDateFilter" aria-label="Filtrar por data">
+                </div>
+                <div class="col-md-2 text-md-right">
+                  <button type="button" class="btn btn-white border btn-sm btn-block" id="btnClearAgendaFilters">Limpar Filtros</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm">
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0 agenda-table">
+                <thead class="thead-light">
+                  <tr>
+                    <th scope="col">Data &amp; Hora</th>
+                    <th scope="col">Cliente / WhatsApp</th>
+                    <th scope="col">Procedimentos</th>
+                    <th scope="col">Profissional</th>
+                    <th scope="col">Valor</th>
+                    <th scope="col">Status &amp; Lembrete 24h</th>
+                    <th scope="col" class="text-right">Ações</th>
+                  </tr>
+                </thead>
+                <tbody id="agendaTableBody"></tbody>
+              </table>
+            </div>
+            <div id="agendaEmptyState" class="text-center py-5 d-none">
+              <i class="far fa-calendar-times fa-3x text-muted mb-3"></i>
+              <h5 class="text-muted">Nenhum agendamento encontrado</h5>
+              <p class="small text-muted mb-3">Tente ajustar os filtros ou crie um novo agendamento acima.</p>
+              <a href="#agendar" class="btn btn-brand btn-sm rounded-pill">Criar Agendamento</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Painel Admin 3: Base Criptografada de Clientes -->
+      <section id="clientes" class="section-padding bg-dark-deep">
+        <div class="container">
+          <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4">
+            <div>
+              <span class="section-tag"><i class="fas fa-user-shield mr-1"></i>Dados Criptografados</span>
+              <h2 class="section-title mb-1">Cadastro &amp; Base de Clientes</h2>
+              <p class="text-muted mb-0">Acesso exclusivo da administração. Todos os registros são criptografados com sua Senha Mestra.</p>
+            </div>
+            <div class="mt-3 mt-lg-0 d-flex flex-wrap align-items-center">
+              <button type="button" class="btn btn-brand btn-sm rounded-pill px-3 mr-2 mb-2" id="btnOpenNewClientModal">
+                <i class="fas fa-user-plus mr-1"></i>Novo Cliente
+              </button>
+              <button type="button" class="btn btn-outline-light btn-sm rounded-pill mr-2 mb-2" id="btnExportDB" title="Baixar backup criptografado">
+                <i class="fas fa-file-shield mr-1"></i><i class="fas fa-download mr-1"></i>Backup Criptografado
+              </button>
+              <label class="btn btn-outline-light btn-sm rounded-pill mb-2 cursor-pointer" title="Importar backup criptografado">
+                <i class="fas fa-upload mr-1"></i>Importar
+                <input type="file" id="importDbInput" accept="application/json" class="d-none">
+              </label>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm mb-4">
+            <div class="card-body py-3">
+              <div class="row align-items-center">
+                <div class="col-md-6 mb-2 mb-md-0">
+                  <div class="input-group input-group-sm">
+                    <div class="input-group-prepend">
+                      <span class="input-group-text bg-dark-surface border-right-0"><i class="fas fa-search text-muted"></i></span>
+                    </div>
+                    <input type="text" class="form-control border-left-0" id="clientSearchInput" placeholder="Buscar cliente por nome, WhatsApp, e-mail ou tipo de cabelo...">
+                  </div>
+                </div>
+                <div class="col-md-6 text-md-right small text-muted">
+                  <span class="badge badge-soft-accent px-3 py-2 rounded-pill mr-2">
+                    <i class="fas fa-users mr-1"></i><span id="clientsCountBadge">0</span> clientes protegidos
+                  </span>
+                  <span class="badge badge-light border px-2 py-2 rounded-pill" id="dbEngineBadge">
+                    <i class="fas fa-lock text-success mr-1"></i>Criptografado
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm">
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0 agenda-table">
+                <thead class="thead-light">
+                  <tr>
+                    <th scope="col">Cliente</th>
+                    <th scope="col">WhatsApp &amp; E-mail</th>
+                    <th scope="col">Perfil Capilar / Notas</th>
+                    <th scope="col">Agendamentos</th>
+                    <th scope="col" class="text-right">Ações</th>
+                  </tr>
+                </thead>
+                <tbody id="clientsTableBody"></tbody>
+              </table>
+            </div>
+            <div id="clientsEmptyState" class="text-center py-5 d-none">
+              <i class="fas fa-user-friends fa-3x text-muted mb-3"></i>
+              <h5 class="text-muted">Nenhum cliente encontrado</h5>
+              <p class="small text-muted mb-3">Cadastre seu primeiro cliente na base protegida.</p>
+              <button type="button" class="btn btn-brand btn-sm rounded-pill" id="btnEmptyNewClient">
+                <i class="fas fa-user-plus mr-1"></i>Cadastrar Cliente
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-4">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-5 text-center text-md-left mb-3 mb-md-0">
+          <strong class="brand-title text-white">Barbearia Black Crown</strong>
+          <span class="text-muted small d-block">Tradição, Navalha &amp; Agendamento Online</span>
+        </div>
+        <div class="col-md-4 text-center mb-3 mb-md-0">
+          <a href="https://instagram.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="text-light mx-2" aria-label="Instagram"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="https://tiktok.com/@barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="text-light mx-2" aria-label="TikTok"><i class="fab fa-tiktok fa-lg"></i></a>
+          <a href="https://facebook.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="text-light mx-2" aria-label="Facebook"><i class="fab fa-facebook-f fa-lg"></i></a>
+          <a href="https://pinterest.com/barbeariablackcrown" target="_blank" rel="noopener noreferrer" class="text-light mx-2" aria-label="Pinterest"><i class="fab fa-pinterest-p fa-lg"></i></a>
+        </div>
+        <div class="col-md-3 text-center text-md-right small text-muted">
+          Desenvolvido por <strong class="text-white">BlockNeon Studio</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp Atendimento -->
+  <a
+    id="floatingWaBtn"
+    href="https://wa.me/5511999990000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Lumi%C3%A8re%20Hair."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa-btn"
+    aria-label="Falar com a barbearia no WhatsApp"
+    title="Falar com a barbearia no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Modal: Cadastro / Edição de Cliente -->
+  <div class="modal fade" id="clientModal" tabindex="-1" role="dialog" aria-labelledby="clientModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="clientModalLabel">
+            <i class="fas fa-user-plus text-accent mr-2"></i>Cadastrar Cliente
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <form id="clientForm" class="needs-validation" novalidate>
+          <div class="modal-body">
+            <input type="hidden" id="modalClientId">
+            <div class="form-group">
+              <label for="modalClientName">Nome Completo <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="modalClientName" placeholder="Ex.: Lucas Pereira" required minlength="3">
+              <div class="invalid-feedback">Informe o nome completo do cliente.</div>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="modalClientWhatsapp">WhatsApp <span class="text-danger">*</span></label>
+                <input type="tel" class="form-control" id="modalClientWhatsapp" placeholder="(11) 99999-9999" required pattern="\(\d{2}\)\s?\d{4,5}-\d{4}">
+                <div class="invalid-feedback">Informe um WhatsApp válido com DDD.</div>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="modalClientEmail">E-mail (opcional)</label>
+                <input type="email" class="form-control" id="modalClientEmail" placeholder="cliente@email.com">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="modalClientBirth">Data de Nascimento</label>
+                <input type="date" class="form-control" id="modalClientBirth">
+              </div>
+              <div class="form-group col-md-6">
+                <label for="modalClientHairType">Tipo de Cabelo</label>
+                <select class="custom-select" id="modalClientHairType">
+                  <option value="">Não informado</option>
+                  <option value="Liso / Fino">Liso / Fino</option>
+                  <option value="Liso / Médio">Liso / Médio</option>
+                  <option value="Ondulado / Médio">Ondulado / Médio</option>
+                  <option value="Ondulado / Comprido">Ondulado / Comprido</option>
+                  <option value="Cacheado / Volumoso">Cacheado / Volumoso</option>
+                  <option value="Crespo">Crespo</option>
+                  <option value="Liso / Descolorido">Liso / Descolorido</option>
+                  <option value="Com Química / Colorido">Com Química / Colorido</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group mb-0">
+              <label for="modalClientNotes">Preferências / Histórico Capilar</label>
+              <textarea class="form-control" id="modalClientNotes" rows="2" placeholder="Ex.: Alergia a amônia, prefere tonalizante quente..."></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light" data-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-brand">
+              <i class="fas fa-save mr-1"></i>Salvar no Banco
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Configurar Mensagem & Webhook WhatsApp 24h -->
+  <div class="modal fade" id="whatsappConfigModal" tabindex="-1" role="dialog" aria-labelledby="whatsappConfigModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="whatsappConfigModalLabel">
+            <i class="fab fa-whatsapp text-whatsapp mr-2"></i>Configurações de Disparo WhatsApp (24h)
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <form id="whatsappConfigForm">
+          <div class="modal-body">
+            <div class="form-group">
+              <label for="salonNameInput" class="font-weight-semibold">Nome da Barbearia</label>
+              <input type="text" class="form-control" id="salonNameInput" value="Barbearia Black Crown">
+            </div>
+
+            <div class="form-group">
+              <label for="waTemplateInput" class="font-weight-semibold">Modelo da Mensagem de Confirmação (24h antes)</label>
+              <textarea class="form-control" id="waTemplateInput" rows="6"></textarea>
+              <small class="form-text text-muted">
+                Variáveis disponíveis:
+                <code>{cliente}</code>, <code>{salao}</code>, <code>{procedimentos}</code>, <code>{profissional}</code>, <code>{data}</code>, <code>{hora}</code>, <code>{valor}</code>
+              </small>
+            </div>
+
+            <div class="form-group">
+              <label for="waWebhookInput" class="font-weight-semibold">Webhook / API de Disparo Automático (Opcional)</label>
+              <input type="url" class="form-control" id="waWebhookInput" placeholder="https://sua-api.com/webhook/whatsapp-lembrete">
+              <small class="form-text text-muted">
+                <strong>Sem webhook:</strong> o disparo abre o WhatsApp Web/App (<code>wa.me</code>) com a mensagem pronta para envio em 1 clique.<br>
+                <strong>Com webhook (Evolution API, Z-API, n8n, Make):</strong> o sistema envia um <code>POST</code> JSON automaticamente para sua integração.
+              </small>
+            </div>
+
+            <div class="p-3 bg-light rounded">
+              <small class="font-weight-bold text-uppercase text-muted d-block mb-1">Pré-visualização da Mensagem</small>
+              <pre id="waTemplatePreview" class="mb-0 small wa-preview-box"></pre>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light" id="btnResetWaTemplate">Restaurar Padrão</button>
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-whatsapp">
+              <i class="fas fa-save mr-1"></i>Salvar Configurações
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Detalhes / Confirmação do Agendamento -->
+  <div class="modal fade" id="appointmentDetailModal" tabindex="-1" role="dialog" aria-labelledby="appointmentDetailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title" id="appointmentDetailModalLabel">Detalhes do Agendamento</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body" id="appointmentDetailBody">
+          <!-- Renderizado via JS -->
+        </div>
+        <div class="modal-footer justify-content-between" id="appointmentDetailFooter">
+          <!-- Botões renderizados via JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner Flutuante de Instalação PWA (Mobile Android & iOS) -->
+  <div id="pwaInstallBanner" class="pwa-install-banner d-none" role="region" aria-label="Instalar aplicativo">
+    <div class="container d-flex align-items-center justify-content-between py-2">
+      <div class="d-flex align-items-center pr-2">
+        <img src="icons/icon-192.png" alt="Ícone Black Crown" class="pwa-banner-icon mr-2">
+        <div class="small">
+          <strong class="d-block">Black Crown App</strong>
+          <span class="text-muted" id="pwaBannerText">Instale no seu celular para acesso rápido.</span>
+        </div>
+      </div>
+      <div class="d-flex align-items-center flex-shrink-0">
+        <button type="button" id="btnInstallBannerAction" class="btn btn-brand btn-sm rounded-pill px-3 mr-2">Instalar</button>
+        <button type="button" id="btnDismissPwaBanner" class="close" aria-label="Fechar aviso">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Guia de Instalação Android & iOS -->
+  <div class="modal fade" id="pwaInstallModal" tabindex="-1" role="dialog" aria-labelledby="pwaInstallModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title d-flex align-items-center" id="pwaInstallModalLabel">
+            <img src="icons/icon-192.png" alt="Ícone" class="pwa-modal-icon mr-2">
+            Instalar no Celular (Android &amp; iOS)
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div id="pwaFileProtocolNotice" class="alert alert-warning small d-none" role="alert">
+            <i class="fas fa-info-circle mr-1"></i>
+            <strong>Aviso local:</strong> Você abriu o arquivo diretamente pelo disco (<code>file://</code>). Para instalar como app nativo no celular, publique o site em <strong>HTTPS</strong> (ex.: GitHub Pages, Netlify, Vercel) ou acesse via servidor local (<code>localhost</code>).
+          </div>
+
+          <div id="pwaNativePromptWrap" class="text-center mb-3 d-none">
+            <button type="button" id="btnModalNativeInstall" class="btn btn-brand btn-block rounded-pill py-2">
+              <i class="fas fa-download mr-2"></i>Instalar Aplicativo Agora
+            </button>
+          </div>
+
+          <div id="pwaAndroidBlock" class="pwa-guide-box p-3 rounded mb-3">
+            <h6 class="font-weight-bold mb-2">
+              <i class="fab fa-android text-success mr-2"></i>No Android (Chrome / Edge)
+            </h6>
+            <ol class="small text-muted pl-3 mb-0">
+              <li>Toque no menu <strong>&#8942;</strong> (três pontinhos) no canto superior direito do navegador.</li>
+              <li>Selecione <strong>"Instalar aplicativo"</strong> ou <strong>"Adicionar à tela inicial"</strong>.</li>
+              <li>Confirme em <strong>Instalar</strong> — o ícone aparecerá junto aos seus apps!</li>
+            </ol>
+          </div>
+
+          <div id="pwaIosBlock" class="pwa-guide-box p-3 rounded">
+            <h6 class="font-weight-bold mb-2">
+              <i class="fab fa-apple text-light mr-2"></i>No iPhone / iPad (Safari)
+            </h6>
+            <ol class="small text-muted pl-3 mb-0">
+              <li>Abra este site no navegador <strong>Safari</strong>.</li>
+              <li>Toque no botão <strong>Compartilhar</strong> <span class="badge badge-light border"><i class="fas fa-share-square"></i></span> na barra inferior.</li>
+              <li>Role para baixo e toque em <strong>"Adicionar à Tela de Início"</strong>.</li>
+              <li>Toque em <strong>Adicionar</strong> no canto superior direito.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-sm rounded-pill px-3" data-dismiss="modal">Entendi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Carrinho de Procedimentos -->
+  <div class="modal fade" id="cartModal" tabindex="-1" role="dialog" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="cartModalLabel">
+            <i class="fas fa-shopping-bag text-accent mr-2"></i>Seu Carrinho de Procedimentos
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body" id="cartModalBody"></div>
+        <div class="modal-footer justify-content-between d-none" id="cartModalFooter">
+          <button type="button" class="btn btn-light btn-sm" id="btnClearCart">Limpar Carrinho</button>
+          <button type="button" class="btn btn-brand btn-sm rounded-pill px-4" id="btnCartCheckout">
+            <i class="far fa-calendar-check mr-1"></i>Finalizar Agendamento
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Publicar Novo Post / Promoção no Feed do Instagram (Proprietário / Admin) -->
+  <div class="modal fade" id="igPostModal" tabindex="-1" role="dialog" aria-labelledby="igPostModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="igPostModalLabel">
+            <i class="fab fa-instagram text-accent mr-2"></i>Publicar Post / Promoção no Site
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <form id="igPostForm" novalidate>
+          <div class="modal-body">
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="igPostType">Categoria</label>
+                <select class="custom-select" id="igPostType" required>
+                  <option value="Promoção">🔥 Promoção</option>
+                  <option value="Novidade">✨ Novidade</option>
+                  <option value="Transformação">💇 Transformação</option>
+                </select>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="igPostTag">Selo de Destaque <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="igPostTag" placeholder="Ex.: 🔥 20% OFF Terça" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="igPostCaption">Legenda do Post <span class="text-danger">*</span></label>
+              <textarea class="form-control" id="igPostCaption" rows="3" placeholder="Descreva a promoção ou novidade dos serviços..." required></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="igPostProcedure">Vincular Procedimento</label>
+                <select class="custom-select" id="igPostProcedure">
+                  <option value="">Nenhum (opcional)</option>
+                </select>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="igPostHashtags">Hashtags</label>
+                <input type="text" class="form-control" id="igPostHashtags" placeholder="#Promocao #BarbeariaBlackCrown">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="igPostImage">URL da Foto (opcional)</label>
+              <input type="url" class="form-control" id="igPostImage" placeholder="https://...">
+              <small class="form-text text-muted">Se deixar em branco, usaremos uma foto editorial padrão do salão.</small>
+            </div>
+            <div class="form-group mb-0">
+              <label for="igPostUrl">Link do Post no Instagram (opcional)</label>
+              <input type="url" class="form-control" id="igPostUrl" placeholder="https://instagram.com/p/...">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light btn-sm" data-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-brand btn-sm rounded-pill px-4">
+              <i class="fas fa-paper-plane mr-1"></i>Publicar no Feed
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Unificado: Login e Cadastro (Identifica automaticamente Cliente ou Proprietário) -->
+  <div class="modal fade" id="clientAuthModal" tabindex="-1" role="dialog" aria-labelledby="clientAuthModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="clientAuthModalLabel">
+            <i class="fas fa-user-shield text-accent mr-2"></i>Entrar ou Criar Conta
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+          <div class="modal-body">
+          <div id="authRequiredNotice" class="alert alert-warning small mb-3 d-none" role="alert">
+            <i class="fas fa-lock mr-1"></i>
+            <strong>Cadastro necessário:</strong> Entre na sua conta ou faça um cadastro rápido para liberar o agendamento dos procedimentos do seu carrinho.
+          </div>
+          <ul class="nav nav-pills nav-fill mb-3" id="clientAuthTabs" role="tablist">
+            <li class="nav-item">
+              <a class="nav-link active" id="tabClientLogin" data-toggle="pill" href="#paneClientLogin" role="tab">Entrar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" id="tabClientRegister" data-toggle="pill" href="#paneClientRegister" role="tab">Criar Conta</a>
+            </li>
+          </ul>
+
+          <div class="tab-content">
+            <!-- Aba Login Unificado (Cliente ou Proprietário) -->
+            <div class="tab-pane fade show active" id="paneClientLogin" role="tabpanel">
+              <form id="clientLoginForm" novalidate>
+                <div class="form-group">
+                  <label for="clientLoginId">E-mail ou WhatsApp</label>
+                  <input type="text" class="form-control" id="clientLoginId" placeholder="seu@email.com ou (11) 99999-9999" required>
+                </div>
+                <div class="form-group">
+                  <label for="clientLoginPassword">Senha</label>
+                  <input type="password" class="form-control" id="clientLoginPassword" autocomplete="current-password" required>
+                </div>
+                <div id="clientLoginError" class="text-danger small mb-2 d-none"></div>
+                <button type="submit" class="btn btn-brand btn-block rounded-pill">
+                  <i class="fas fa-sign-in-alt mr-1"></i>Entrar no Sistema
+                </button>
+              </form>
+
+              <div id="ownerFirstSetupLinkWrap" class="text-center mt-3 pt-3 border-top d-none">
+                <small class="text-muted d-block mb-1">É o proprietário da barbearia e está no primeiro acesso?</small>
+                <button type="button" class="btn btn-link btn-sm text-accent font-weight-semibold p-0" id="btnOpenOwnerFirstSetup">
+                  <i class="fas fa-key mr-1"></i>Configurar conta da Barbearia (Admin)
+                </button>
+              </div>
+            </div>
+
+            <!-- Aba Cadastro Cliente -->
+            <div class="tab-pane fade" id="paneClientRegister" role="tabpanel">
+              <form id="clientRegisterForm" novalidate>
+                <div class="form-group">
+                  <label for="clientRegName">Nome Completo <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="clientRegName" placeholder="Ex.: Carlos Eduardo" required minlength="3">
+                </div>
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="clientRegWhatsapp">WhatsApp <span class="text-danger">*</span></label>
+                    <input type="tel" class="form-control" id="clientRegWhatsapp" placeholder="(11) 99999-9999" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="clientRegEmail">E-mail (opcional)</label>
+                    <input type="email" class="form-control" id="clientRegEmail" placeholder="voce@email.com">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="clientRegHairType">Tipo de Cabelo</label>
+                  <select class="custom-select" id="clientRegHairType">
+                    <option value="">Não informado</option>
+                    <option value="Liso / Fino">Liso / Fino</option>
+                    <option value="Liso / Médio">Liso / Médio</option>
+                    <option value="Ondulado / Médio">Ondulado / Médio</option>
+                    <option value="Ondulado / Comprido">Ondulado / Comprido</option>
+                    <option value="Cacheado / Volumoso">Cacheado / Volumoso</option>
+                    <option value="Crespo">Crespo</option>
+                    <option value="Com Química / Colorido">Com Química / Colorido</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="clientRegPassword">Crie uma Senha <span class="text-danger">*</span></label>
+                    <input type="password" class="form-control" id="clientRegPassword" minlength="6" autocomplete="new-password" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="clientRegPasswordConfirm">Confirmar Senha <span class="text-danger">*</span></label>
+                    <input type="password" class="form-control" id="clientRegPasswordConfirm" minlength="6" autocomplete="new-password" required>
+                  </div>
+                </div>
+                <div id="clientRegisterError" class="text-danger small mb-2 d-none"></div>
+                <button type="submit" class="btn btn-brand btn-block rounded-pill">
+                  <i class="fas fa-user-plus mr-1"></i>Criar Minha Conta
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Editar Perfil do Cliente Logado -->
+  <div class="modal fade" id="clientProfileModal" tabindex="-1" role="dialog" aria-labelledby="clientProfileModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="clientProfileModalLabel">
+            <i class="fas fa-user-edit text-accent mr-2"></i>Meu Perfil
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <form id="clientProfileForm" novalidate>
+          <div class="modal-body">
+            <div class="form-group">
+              <label for="profileName">Nome Completo</label>
+              <input type="text" class="form-control" id="profileName" required minlength="3">
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="profileWhatsapp">WhatsApp</label>
+                <input type="tel" class="form-control" id="profileWhatsapp" required>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="profileEmail">E-mail</label>
+                <input type="email" class="form-control" id="profileEmail">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="profileHairType">Tipo de Cabelo</label>
+              <select class="custom-select" id="profileHairType">
+                <option value="">Não informado</option>
+                <option value="Liso / Fino">Liso / Fino</option>
+                <option value="Liso / Médio">Liso / Médio</option>
+                <option value="Ondulado / Médio">Ondulado / Médio</option>
+                <option value="Ondulado / Comprido">Ondulado / Comprido</option>
+                <option value="Cacheado / Volumoso">Cacheado / Volumoso</option>
+                <option value="Crespo">Crespo</option>
+                <option value="Com Química / Colorido">Com Química / Colorido</option>
+              </select>
+            </div>
+            <div class="form-group mb-0">
+              <label for="profileNotes">Preferências Capilares</label>
+              <textarea class="form-control" id="profileNotes" rows="2"></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light btn-sm" data-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-brand btn-sm rounded-pill px-3">Salvar Alterações</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Autenticação do Proprietário / Administrador -->
+  <div class="modal fade" id="adminAuthModal" tabindex="-1" role="dialog" aria-labelledby="adminAuthModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="adminAuthModalLabel">
+            <i class="fas fa-shield-alt text-accent mr-2"></i>Área Restrita da Barbearia
+          </h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <!-- Modo 1: Primeira Configuração do Proprietário / Admin -->
+        <form id="authSetupForm" class="d-none" novalidate>
+          <div class="modal-body">
+            <div class="alert alert-info small mb-3">
+              <i class="fas fa-lock mr-1"></i>
+              <strong>Primeiro Acesso do Proprietário:</strong> Defina seu <strong>E-mail de acesso</strong> e sua <strong>Senha Mestra</strong> para criptografar a base da barbearia. Depois, você entrará pelo mesmo botão <em>Entrar / Cadastrar</em>.
+            </div>
+            <div class="form-group">
+              <label for="setupAdminEmail">E-mail do Proprietário / Admin <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="setupAdminEmail" placeholder="admin@blackcrownbarber.com" autocomplete="username" required>
+            </div>
+            <div class="form-group">
+              <label for="setupPassword">Crie uma Senha Mestra (mín. 6 caracteres) <span class="text-danger">*</span></label>
+              <input type="password" class="form-control" id="setupPassword" minlength="6" autocomplete="new-password" required>
+            </div>
+            <div class="form-group">
+              <label for="setupPasswordConfirm">Confirme a Senha Mestra</label>
+              <input type="password" class="form-control" id="setupPasswordConfirm" minlength="6" autocomplete="new-password" required>
+            </div>
+            <div class="custom-control custom-checkbox">
+              <input type="checkbox" class="custom-control-input" id="setupIncludeDemoCheck" checked>
+              <label class="custom-control-label small text-muted" for="setupIncludeDemoCheck">
+                Carregar clientes e agendamentos de demonstração (já criptografados)
+              </label>
+            </div>
+            <div id="setupAuthError" class="text-danger small mt-2 d-none"></div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light btn-sm" data-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-brand btn-sm px-4 rounded-pill">
+              <i class="fas fa-shield-alt mr-1"></i>Criar Cofre Seguro
+            </button>
+          </div>
+        </form>
+
+        <!-- Modo 2: Desbloquear Cofre -->
+        <form id="authUnlockForm" class="d-none" novalidate>
+          <div class="modal-body">
+            <p class="small text-muted mb-3">Digite sua Senha Mestra para descriptografar e acessar a base de clientes, agenda e disparos WhatsApp 24h.</p>
+            <div class="form-group mb-2">
+              <label for="unlockPassword">Senha Mestra</label>
+              <input type="password" class="form-control" id="unlockPassword" autocomplete="current-password" required>
+            </div>
+            <div id="unlockAuthError" class="text-danger small mt-2 d-none"></div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light btn-sm" data-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-brand btn-sm px-4 rounded-pill" id="btnSubmitUnlock">
+              <i class="fas fa-unlock mr-1"></i>Desbloquear Painel
+            </button>
+          </div>
+        </form>
+
+        <!-- Modo 3: Alterar Senha Mestra -->
+        <form id="authChangeForm" class="d-none" novalidate>
+          <div class="modal-body">
+            <p class="small text-muted mb-3">Todos os clientes e agendamentos serão recriptografados automaticamente com a nova senha.</p>
+            <div class="form-group">
+              <label for="changeCurrentPassword">Senha Atual</label>
+              <input type="password" class="form-control" id="changeCurrentPassword" autocomplete="current-password" required>
+            </div>
+            <div class="form-group">
+              <label for="changeNewPassword">Nova Senha Mestra (mín. 6 caracteres)</label>
+              <input type="password" class="form-control" id="changeNewPassword" minlength="6" autocomplete="new-password" required>
+            </div>
+            <div class="form-group mb-2">
+              <label for="changeConfirmPassword">Confirmar Nova Senha</label>
+              <input type="password" class="form-control" id="changeConfirmPassword" minlength="6" autocomplete="new-password" required>
+            </div>
+            <div id="changeAuthError" class="text-danger small mt-2 d-none"></div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light btn-sm" data-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-brand btn-sm px-4 rounded-pill">
+              <i class="fas fa-key mr-1"></i>Atualizar Senha
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div aria-live="polite" aria-atomic="true" class="toast-wrapper">
+    <div id="toastContainer"></div>
+  </div>
+
+  <!-- jQuery 3.5.1, Popper.js 1.16.1, Bootstrap 4.6.2 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+
+  <!-- App Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/crypto.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>
